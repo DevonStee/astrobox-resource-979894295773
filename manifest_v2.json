@@ -3,7 +3,7 @@
     "id": "979894295773",
     "restype": "watchface",
     "name": "埃菲尔铁塔 EIFFEL STREAK",
-    "description": "EIFFEL STREAK_铁塔夜景_手抖拖影\n\nv0.0.1 更新了AOD的动画, 现在在AOD情况下也可以看到没有开灯的铁塔\n\n铁塔的橙色灯光拖成一道道光, 时间用稀疏的白色光点实现.\n\n塔顶灯塔约每 4 秒朝你闪一次, 拖影里的星星跟着闪; 铁塔亮度跟着电量变, 电量低于 30% 时灯暗下来, 不再转; 息屏只留点阵时间\n目前支持小米手环 10 / 11/nfc / 9 Pro / 10 Pro / REDMI Watch 6\n更新：加了 REDMI Watch 6 版\n由于 AstroBox 平台限制, 无法上传动态照片, 想看亮屏和 AOD 动画, 以及具体怎么使用的详细说明, 可以移步小红书 @叫我Brin就好",
+    "description": "## 本次更新\n\n- 新增 **小米手环 9**、**REDMI Watch 5**\n\n## 支持设备\n\n- 小米手环 10 / 11(含 NFC)\n- 小米手环 9\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## 说明\n\nEIFFEL STREAK_铁塔夜景_手抖拖影\n\nv0.0.1 更新了AOD的动画, 现在在AOD情况下也可以看到没有开灯的铁塔\n\n铁塔的橙色灯光拖成一道道光, 时间用稀疏的白色光点实现.\n\n塔顶灯塔约每 4 秒朝你闪一次, 拖影里的星星跟着闪; 铁塔亮度跟着电量变, 电量低于 30% 时灯暗下来, 不再转; 息屏只留点阵时间\n\n更新：加了 REDMI Watch 6 版\n\n由于 AstroBox 平台限制, 无法上传动态照片, 想看亮屏和 AOD 动画, 以及具体怎么使用的详细说明, 可以移步小红书 @叫我Brin就好",
     "preview": [
       "media/00-预览-RW6-Pro.webp",
       "media/00-预览-Pro适配.webp",
@@ -27,6 +27,16 @@
     }
   ],
   "downloads": {
+    "xmb9": {
+      "version": "0.0.1",
+      "file_name": "downloads/Eiffel Streak Band9.face",
+      "versionCode": 1
+    },
+    "xmrw5": {
+      "version": "0.0.1",
+      "file_name": "downloads/Eiffel Streak RW5.face",
+      "versionCode": 1
+    },
     "xmrw6": {
       "version": "0.0.1",
       "file_name": "downloads/Eiffel Streak RW6.face",
